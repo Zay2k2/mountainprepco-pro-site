@@ -1,0 +1,1 @@
+export default function Plans(){return (<main style={{maxWidth:1200,margin:'0 auto',padding:'2rem 1rem 3rem'}}><h1>Plans</h1><p>Goal-based: Cut, Perform, Gain. Then choose 10/15/20 meals.</p></main>)}
